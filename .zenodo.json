@@ -1,0 +1,13 @@
+{
+  "title": "rct-metabolomics-limma: differential analysis of a randomized trial with repeated metabolomics measurements",
+  "description": "Generic R scripts for the main statistical analyses of a randomized, multi-arm trial with repeated metabolomics measurements: projection of a pre-trained metabolic signature, arm x week limma models of change from baseline, continuous dose and interaction models, feature-by-feature comparison of treatment effects, and comparison of treatment effects with an external reference effect.",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Bonelli, Roberto",
+      "affiliation": "Lowy Medical Research Institute"
+    }
+  ],
+  "license": "MIT",
+  "keywords": ["metabolomics", "randomized controlled trial", "limma", "R", "repeated measures"]
+}
